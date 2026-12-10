@@ -128,8 +128,6 @@
 
 
 
-
-
 <link rel="stylesheet" href="/css/category-mission-control.css">
 
 <div class="mc-category">
@@ -142,27 +140,77 @@
       <p class="mc-kicker"><span class="mc-live-dot" aria-hidden="true"></span> RESEARCH DIVISION · BEYOND THE JOYSTICK</p>
       <h1 id="mc-category-title">Computer Vision</h1>
       <p class="mc-hero__intro">Explore the concepts, technologies, and missions shaping autonomous robotics.</p>
-
       <div class="mc-hero__meta">
-        <span><strong>6</strong> ARTICLES</span>
+        <span><strong>7</strong> ARTICLES</span>
         <span class="mc-meta-divider" aria-hidden="true"></span>
         <span>FIELD NOTES &amp; TECHNICAL DOSSIERS</span>
       </div>
-
       <a class="mc-scroll-link" href="#category-archive">EXPLORE THE DOSSIERS <span aria-hidden="true">↓</span></a>
     </div>
 
-    <div class="mc-hero__visual" aria-hidden="true">
-      <div class="mc-radar">
-        <span class="mc-radar__ring mc-radar__ring--one"></span>
-        <span class="mc-radar__ring mc-radar__ring--two"></span>
-        <span class="mc-radar__ring mc-radar__ring--three"></span>
-        <span class="mc-radar__cross mc-radar__cross--h"></span>
-        <span class="mc-radar__cross mc-radar__cross--v"></span>
-        <span class="mc-radar__sweep"></span>
-        <span class="mc-radar__point mc-radar__point--one"></span>
-        <span class="mc-radar__point mc-radar__point--two"></span>
-        <span class="mc-radar__point mc-radar__point--three"></span>
+    <div class="mc-hero__visual">
+      <div class="mc-radar" data-article-radar aria-label="Article radar">
+        <span class="mc-radar__ring mc-radar__ring--one" aria-hidden="true"></span>
+        <span class="mc-radar__ring mc-radar__ring--two" aria-hidden="true"></span>
+        <span class="mc-radar__ring mc-radar__ring--three" aria-hidden="true"></span>
+        <span class="mc-radar__cross mc-radar__cross--h" aria-hidden="true"></span>
+        <span class="mc-radar__cross mc-radar__cross--v" aria-hidden="true"></span>
+        <span class="mc-radar__sweep" aria-hidden="true"></span>
+
+        <div class="mc-radar__points" data-radar-points aria-hidden="true">
+          
+            <span
+              class="mc-radar__point"
+              data-radar-point
+              data-title="Optical Flow for Space Robotics: From Pixel Motion to Obstacle Detection"
+              data-url="/optical-flow-space-robotics-visual-obstacle-detection/"
+            ></span>
+          
+            <span
+              class="mc-radar__point"
+              data-radar-point
+              data-title="Camera Geometry Playground: Explore Intrinsics, Pose and Lens Distortion"
+              data-url="/camera-geometry-playground-opencv/"
+            ></span>
+          
+            <span
+              class="mc-radar__point"
+              data-radar-point
+              data-title="Rover Camera Calibration: The Mathematics of Space Vision"
+              data-url="/rover-camera-calibration-mathematics/"
+            ></span>
+          
+            <span
+              class="mc-radar__point"
+              data-radar-point
+              data-title="What Self-Driving Cars Can (and Can’t) Teach Space Rovers"
+              data-url="/self-driving-cars-and-space-rovers/"
+            ></span>
+          
+            <span
+              class="mc-radar__point"
+              data-radar-point
+              data-title="Rover Perception Systems: How LiDAR, Stereo Vision, and IMUs Work Together"
+              data-url="/rover-perception-systems/"
+            ></span>
+          
+            <span
+              class="mc-radar__point"
+              data-radar-point
+              data-title="What is SLAM? The Key Technology for Autonomous Rover Mapping"
+              data-url="/what-is-slam-the-key-technology-for-autonomous-rover-mapping/"
+            ></span>
+          
+            <span
+              class="mc-radar__point"
+              data-radar-point
+              data-title="The Evolution of Rover AI: A Deep Dive From Sojourner to AutoNav"
+              data-url="/the-evolution-of-rover-ai/"
+            ></span>
+          
+        </div>
+
+        <div class="mc-radar__current" data-radar-current aria-live="polite" aria-atomic="true"></div>
       </div>
       <p class="mc-visual-caption">AUTONOMOUS SYSTEMS<br><span>KNOWLEDGE BASE / ONLINE</span></p>
     </div>
@@ -191,19 +239,19 @@
       
         
         <article class="mc-featured">
-          <a class="mc-featured__image" href="/camera-geometry-playground-opencv/" aria-label="Read Camera Geometry Playground: Explore Intrinsics, Pose and Lens Distortion">
+          <a class="mc-featured__image" href="/optical-flow-space-robotics-visual-obstacle-detection/" aria-label="Read Optical Flow for Space Robotics: From Pixel Motion to Obstacle Detection">
             
-              <img src="/images/camera-calibration-lab-examples.png" alt="" loading="lazy">
+              <img src="/images/mare-lunar-rover-lucas-kanade-feature-tracking-cover.png" alt="" loading="lazy">
             
             <span class="mc-image-label">LATEST DOSSIER</span>
           </a>
           <div class="mc-featured__body">
-            <p class="mc-featured__meta">PUBLISHED 24 JAN 2026 <span aria-hidden="true">·</span> 8 MIN READ</p>
-            <h3><a href="/camera-geometry-playground-opencv/">Camera Geometry Playground: Explore Intrinsics, Pose and Lens Distortion</a></h3>
-            <p class="mc-featured__excerpt">Explore how a virtual pinhole camera responds to focal length, optical center, pose and radial lens distortion. An interactive OpenCV playground for understanding camera geometry before calibrating real hardware.</p>
+            <p class="mc-featured__meta">PUBLISHED 10 JAN 2026 <span aria-hidden="true">·</span> 13 MIN READ</p>
+            <h3><a href="/optical-flow-space-robotics-visual-obstacle-detection/">Optical Flow for Space Robotics: From Pixel Motion to Obstacle Detection</a></h3>
+            <p class="mc-featured__excerpt">Explore how optical flow turns consecutive rover camera images into motion cues for visual navigation, obstacle awareness and autonomous driving.</p>
             <div class="mc-featured__footer">
               <span>FILE 001 · COMPUTER VISION</span>
-              <a href="/camera-geometry-playground-opencv/">READ THE ARTICLE <span aria-hidden="true">↗</span></a>
+              <a href="/optical-flow-space-robotics-visual-obstacle-detection/">READ THE ARTICLE <span aria-hidden="true">↗</span></a>
             </div>
           </div>
         </article>
@@ -211,25 +259,40 @@
     
   </section>
 
-
+  
   <section class="mc-archive" id="category-archive" aria-labelledby="mc-archive-title">
     <div class="mc-archive__heading">
       <div>
         <p class="mc-section-index">03 / KNOWLEDGE ARCHIVE</p>
         <h2 id="mc-archive-title">Explore the dossiers</h2>
       </div>
-      <span class="mc-archive__count">6 TOTAL ENTRIES</span>
+      <span class="mc-archive__count">7 TOTAL ENTRIES</span>
     </div>
 
     
       <div class="mc-card-grid">
         
           <article class="mc-card">
+            <a class="mc-card__image" href="/optical-flow-space-robotics-visual-obstacle-detection/" tabindex="-1" aria-hidden="true">
+              
+                <img src="/images/mare-lunar-rover-lucas-kanade-feature-tracking-cover.png" alt="" loading="lazy">
+              
+              <span class="mc-card__file">FILE 001</span>
+            </a>
+            <div class="mc-card__body">
+              <p class="mc-card__meta">10 JAN 2026 <span aria-hidden="true">·</span> 13 MIN READ</p>
+              <h3><a href="/optical-flow-space-robotics-visual-obstacle-detection/">Optical Flow for Space Robotics: From Pixel Motion to Obstacle Detection</a></h3>
+              <p class="mc-card__excerpt">Explore how optical flow turns consecutive rover camera images into motion cues for visual navigation, obstacle awareness and autonomous driving.</p>
+              <a class="mc-card__link" href="/optical-flow-space-robotics-visual-obstacle-detection/">OPEN DOSSIER <span aria-hidden="true">→</span></a>
+            </div>
+          </article>
+        
+          <article class="mc-card">
             <a class="mc-card__image" href="/camera-geometry-playground-opencv/" tabindex="-1" aria-hidden="true">
               
                 <img src="/images/camera-calibration-lab-examples.png" alt="" loading="lazy">
               
-              <span class="mc-card__file">FILE 001</span>
+              <span class="mc-card__file">FILE 002</span>
             </a>
             <div class="mc-card__body">
               <p class="mc-card__meta">24 JAN 2026 <span aria-hidden="true">·</span> 8 MIN READ</p>
@@ -244,7 +307,7 @@
               
                 <img src="/images/camera-calibration-lab-examples.png" alt="" loading="lazy">
               
-              <span class="mc-card__file">FILE 002</span>
+              <span class="mc-card__file">FILE 003</span>
             </a>
             <div class="mc-card__body">
               <p class="mc-card__meta">21 JAN 2026 <span aria-hidden="true">·</span> 4 MIN READ</p>
@@ -259,7 +322,7 @@
               
                 <img src="/wp-content/uploads/2026/03/Self-driving-cars-and-space-rovers-scaled.png" alt="" loading="lazy">
               
-              <span class="mc-card__file">FILE 003</span>
+              <span class="mc-card__file">FILE 004</span>
             </a>
             <div class="mc-card__body">
               <p class="mc-card__meta">14 JAN 2026 <span aria-hidden="true">·</span> 13 MIN READ</p>
@@ -274,7 +337,7 @@
               
                 <img src="/wp-content/uploads/2025/11/rover_lidar.jpg" alt="" loading="lazy">
               
-              <span class="mc-card__file">FILE 004</span>
+              <span class="mc-card__file">FILE 005</span>
             </a>
             <div class="mc-card__body">
               <p class="mc-card__meta">22 JAN 2025 <span aria-hidden="true">·</span> 6 MIN READ</p>
@@ -289,7 +352,7 @@
               
                 <img src="/wp-content/uploads/2025/11/perseverance-selfie.webp" alt="" loading="lazy">
               
-              <span class="mc-card__file">FILE 005</span>
+              <span class="mc-card__file">FILE 006</span>
             </a>
             <div class="mc-card__body">
               <p class="mc-card__meta">08 JAN 2025 <span aria-hidden="true">·</span> 6 MIN READ</p>
@@ -304,7 +367,7 @@
               
                 <img src="/wp-content/uploads/2025/10/PIA26073medium.jpg" alt="" loading="lazy">
               
-              <span class="mc-card__file">FILE 006</span>
+              <span class="mc-card__file">FILE 007</span>
             </a>
             <div class="mc-card__body">
               <p class="mc-card__meta">01 JAN 2025 <span aria-hidden="true">·</span> 13 MIN READ</p>
@@ -341,6 +404,15 @@
           
           
           
+            <a href="/categories/algorithms--ai/"><span>Algorithms &amp; AI</span><span aria-hidden="true">↗</span></a>
+          
+        
+      
+        
+        
+          
+          
+          
             <a href="/categories/algorithms-ai/"><span>Algorithms &amp; AI</span><span aria-hidden="true">↗</span></a>
           
         
@@ -369,6 +441,15 @@
           
           
             <a href="/categories/projects-tutorials/"><span>Projects &amp; Tutorials</span><span aria-hidden="true">↗</span></a>
+          
+        
+      
+        
+        
+          
+          
+          
+            <a href="/categories/sensors--hardware/"><span>Sensors &amp; Hardware</span><span aria-hidden="true">↗</span></a>
           
         
       

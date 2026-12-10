@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>Planetary Robotics on Beyond the Joystick</title>
+		<link>http://localhost:1313/tags/planetary-robotics/</link>
+		<description>Recent content in Planetary Robotics on Beyond the Joystick</description>
+		<generator>Hugo</generator>
+		<language>en-us</language>
+		
+		
+		
+		
+			<lastBuildDate>Thu, 10 Dec 2026 12:00:00 +0100</lastBuildDate>
+		
+			<atom:link href="http://localhost:1313/tags/planetary-robotics/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Optical Flow for Space Robotics: From Pixel Motion to Obstacle Detection</title>
+				<link>http://localhost:1313/optical-flow-space-robotics-visual-obstacle-detection/</link>
+				<pubDate>Thu, 10 Dec 2026 12:00:00 +0100</pubDate>
+				<guid>http://localhost:1313/optical-flow-space-robotics-visual-obstacle-detection/</guid>
+				<description>&lt;!-- wp:paragraph --&gt;&#xA;&lt;p&gt;Imagine a rover approaching a field of rocks on the Moon. The vehicle cannot rely on a human operator watching a live video feed and steering around every hazard: communication with Earth is delayed, bandwidth is limited, and the rover must make local decisions. Its cameras, however, continuously observe how the terrain moves across the image as the vehicle drives.&lt;/p&gt;&#xA;&lt;!-- /wp:paragraph --&gt;&#xA;&lt;!-- wp:paragraph --&gt;&#xA;&lt;p&gt;This apparent movement is called &lt;strong&gt;Optical Flow&lt;/strong&gt;. By comparing consecutive camera frames, a rover can estimate the direction and speed of visual motion, identify patterns linked to its own movement, and derive useful cues about nearby terrain. Optical Flow does not automatically tell the rover what an object is or guarantee that a path is safe. It is a lightweight source of motion information that can support a wider perception and navigation system.&lt;/p&gt;</description>
+			</item>
+	</channel>
+</rss>

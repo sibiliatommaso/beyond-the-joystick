@@ -10,21 +10,77 @@
 		
 		
 		
-			<lastBuildDate>Sat, 24 Oct 2026 09:00:00 +0200</lastBuildDate>
+			<lastBuildDate>Thu, 10 Dec 2026 12:00:00 +0100</lastBuildDate>
 		
 			<atom:link href="http://localhost:1313/tags/index.xml" rel="self" type="application/rss+xml" />
 			<item>
-				<title>Camera Geometry</title>
-				<link>http://localhost:1313/tags/camera-geometry/</link>
-				<pubDate>Sat, 24 Oct 2026 09:00:00 +0200</pubDate>
-				<guid>http://localhost:1313/tags/camera-geometry/</guid>
+				<title>Autonomous Navigation</title>
+				<link>http://localhost:1313/tags/autonomous-navigation/</link>
+				<pubDate>Thu, 10 Dec 2026 12:00:00 +0100</pubDate>
+				<guid>http://localhost:1313/tags/autonomous-navigation/</guid>
 				<description></description>
 			</item>
 			<item>
 				<title>Computer Vision</title>
 				<link>http://localhost:1313/tags/computer-vision/</link>
-				<pubDate>Sat, 24 Oct 2026 09:00:00 +0200</pubDate>
+				<pubDate>Thu, 10 Dec 2026 12:00:00 +0100</pubDate>
 				<guid>http://localhost:1313/tags/computer-vision/</guid>
+				<description></description>
+			</item>
+			<item>
+				<title>Lucas-Kanade</title>
+				<link>http://localhost:1313/tags/lucas-kanade/</link>
+				<pubDate>Thu, 10 Dec 2026 12:00:00 +0100</pubDate>
+				<guid>http://localhost:1313/tags/lucas-kanade/</guid>
+				<description></description>
+			</item>
+			<item>
+				<title>MARE Lunar Rover Simulator</title>
+				<link>http://localhost:1313/tags/mare-lunar-rover-simulator/</link>
+				<pubDate>Thu, 10 Dec 2026 12:00:00 +0100</pubDate>
+				<guid>http://localhost:1313/tags/mare-lunar-rover-simulator/</guid>
+				<description></description>
+			</item>
+			<item>
+				<title>Obstacle Detection</title>
+				<link>http://localhost:1313/tags/obstacle-detection/</link>
+				<pubDate>Thu, 10 Dec 2026 12:00:00 +0100</pubDate>
+				<guid>http://localhost:1313/tags/obstacle-detection/</guid>
+				<description></description>
+			</item>
+			<item>
+				<title>Optical Flow</title>
+				<link>http://localhost:1313/tags/optical-flow/</link>
+				<pubDate>Thu, 10 Dec 2026 12:00:00 +0100</pubDate>
+				<guid>http://localhost:1313/tags/optical-flow/</guid>
+				<description></description>
+			</item>
+			<item>
+				<title>Planetary Robotics</title>
+				<link>http://localhost:1313/tags/planetary-robotics/</link>
+				<pubDate>Thu, 10 Dec 2026 12:00:00 +0100</pubDate>
+				<guid>http://localhost:1313/tags/planetary-robotics/</guid>
+				<description></description>
+			</item>
+			<item>
+				<title>ROS 2</title>
+				<link>http://localhost:1313/tags/ros-2/</link>
+				<pubDate>Thu, 10 Dec 2026 12:00:00 +0100</pubDate>
+				<guid>http://localhost:1313/tags/ros-2/</guid>
+				<description></description>
+			</item>
+			<item>
+				<title>Visual Odometry</title>
+				<link>http://localhost:1313/tags/visual-odometry/</link>
+				<pubDate>Thu, 10 Dec 2026 12:00:00 +0100</pubDate>
+				<guid>http://localhost:1313/tags/visual-odometry/</guid>
+				<description></description>
+			</item>
+			<item>
+				<title>Camera Geometry</title>
+				<link>http://localhost:1313/tags/camera-geometry/</link>
+				<pubDate>Sat, 24 Oct 2026 09:00:00 +0200</pubDate>
+				<guid>http://localhost:1313/tags/camera-geometry/</guid>
 				<description></description>
 			</item>
 			<item>
@@ -84,24 +140,10 @@
 				<description></description>
 			</item>
 			<item>
-				<title>ROS 2</title>
-				<link>http://localhost:1313/tags/ros-2/</link>
-				<pubDate>Wed, 21 Oct 2026 15:06:12 +0000</pubDate>
-				<guid>http://localhost:1313/tags/ros-2/</guid>
-				<description></description>
-			</item>
-			<item>
 				<title>Arduino Mega</title>
 				<link>http://localhost:1313/tags/arduino-mega/</link>
 				<pubDate>Sun, 20 Sep 2026 08:19:05 +0000</pubDate>
 				<guid>http://localhost:1313/tags/arduino-mega/</guid>
-				<description></description>
-			</item>
-			<item>
-				<title>Lucas-Kanade</title>
-				<link>http://localhost:1313/tags/lucas-kanade/</link>
-				<pubDate>Sun, 20 Sep 2026 08:19:05 +0000</pubDate>
-				<guid>http://localhost:1313/tags/lucas-kanade/</guid>
 				<description></description>
 			</item>
 			<item>
@@ -144,13 +186,6 @@
 				<link>http://localhost:1313/tags/space-robotics/</link>
 				<pubDate>Sun, 20 Sep 2026 08:19:05 +0000</pubDate>
 				<guid>http://localhost:1313/tags/space-robotics/</guid>
-				<description></description>
-			</item>
-			<item>
-				<title>Visual Odometry</title>
-				<link>http://localhost:1313/tags/visual-odometry/</link>
-				<pubDate>Sun, 20 Sep 2026 08:19:05 +0000</pubDate>
-				<guid>http://localhost:1313/tags/visual-odometry/</guid>
 				<description></description>
 			</item>
 			<item>
@@ -242,13 +277,6 @@
 				<link>http://localhost:1313/tags/slam/</link>
 				<pubDate>Sat, 14 Mar 2026 08:00:00 +0000</pubDate>
 				<guid>http://localhost:1313/tags/slam/</guid>
-				<description></description>
-			</item>
-			<item>
-				<title>Autonomous Navigation</title>
-				<link>http://localhost:1313/tags/autonomous-navigation/</link>
-				<pubDate>Sat, 14 Feb 2026 08:30:00 +0000</pubDate>
-				<guid>http://localhost:1313/tags/autonomous-navigation/</guid>
 				<description></description>
 			</item>
 			<item>

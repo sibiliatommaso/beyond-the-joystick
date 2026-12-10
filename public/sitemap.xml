@@ -5,16 +5,58 @@
     <loc>http://localhost:1313/camera-geometry-playground-opencv/</loc>
     <lastmod>2026-10-24T09:00:00+02:00</lastmod>
   </url><url>
-    <loc>http://localhost:1313/</loc>
-    <lastmod>2026-10-24T09:00:00+02:00</lastmod>
+    <loc>http://localhost:1313/categories/algorithms--ai/</loc>
+    <lastmod>2026-12-10T12:00:00+01:00</lastmod>
   </url><url>
-    <loc>http://localhost:1313/tags/camera-geometry/</loc>
-    <lastmod>2026-10-24T09:00:00+02:00</lastmod>
+    <loc>http://localhost:1313/posts/</loc>
+    <lastmod>2026-12-10T12:00:00+01:00</lastmod>
+  </url><url>
+    <loc>http://localhost:1313/tags/autonomous-navigation/</loc>
+    <lastmod>2026-12-10T12:00:00+01:00</lastmod>
+  </url><url>
+    <loc>http://localhost:1313/</loc>
+    <lastmod>2026-12-10T12:00:00+01:00</lastmod>
   </url><url>
     <loc>http://localhost:1313/categories/</loc>
-    <lastmod>2026-10-24T09:00:00+02:00</lastmod>
+    <lastmod>2026-12-10T12:00:00+01:00</lastmod>
   </url><url>
     <loc>http://localhost:1313/tags/computer-vision/</loc>
+    <lastmod>2026-12-10T12:00:00+01:00</lastmod>
+  </url><url>
+    <loc>http://localhost:1313/categories/core-concepts/</loc>
+    <lastmod>2026-12-10T12:00:00+01:00</lastmod>
+  </url><url>
+    <loc>http://localhost:1313/tags/lucas-kanade/</loc>
+    <lastmod>2026-12-10T12:00:00+01:00</lastmod>
+  </url><url>
+    <loc>http://localhost:1313/tags/mare-lunar-rover-simulator/</loc>
+    <lastmod>2026-12-10T12:00:00+01:00</lastmod>
+  </url><url>
+    <loc>http://localhost:1313/tags/obstacle-detection/</loc>
+    <lastmod>2026-12-10T12:00:00+01:00</lastmod>
+  </url><url>
+    <loc>http://localhost:1313/tags/optical-flow/</loc>
+    <lastmod>2026-12-10T12:00:00+01:00</lastmod>
+  </url><url>
+    <loc>http://localhost:1313/optical-flow-space-robotics-visual-obstacle-detection/</loc>
+    <lastmod>2026-12-10T12:00:00+01:00</lastmod>
+  </url><url>
+    <loc>http://localhost:1313/tags/planetary-robotics/</loc>
+    <lastmod>2026-12-10T12:00:00+01:00</lastmod>
+  </url><url>
+    <loc>http://localhost:1313/tags/ros-2/</loc>
+    <lastmod>2026-12-10T12:00:00+01:00</lastmod>
+  </url><url>
+    <loc>http://localhost:1313/categories/sensors--hardware/</loc>
+    <lastmod>2026-12-10T12:00:00+01:00</lastmod>
+  </url><url>
+    <loc>http://localhost:1313/tags/</loc>
+    <lastmod>2026-12-10T12:00:00+01:00</lastmod>
+  </url><url>
+    <loc>http://localhost:1313/tags/visual-odometry/</loc>
+    <lastmod>2026-12-10T12:00:00+01:00</lastmod>
+  </url><url>
+    <loc>http://localhost:1313/tags/camera-geometry/</loc>
     <lastmod>2026-10-24T09:00:00+02:00</lastmod>
   </url><url>
     <loc>http://localhost:1313/tags/extrinsic-parameters/</loc>
@@ -44,22 +86,10 @@
     <loc>http://localhost:1313/categories/sensors-hardware/</loc>
     <lastmod>2026-10-24T09:00:00+02:00</lastmod>
   </url><url>
-    <loc>http://localhost:1313/tags/</loc>
-    <lastmod>2026-10-24T09:00:00+02:00</lastmod>
-  </url><url>
-    <loc>http://localhost:1313/posts/</loc>
-    <lastmod>2026-10-21T15:06:12+00:00</lastmod>
-  </url><url>
     <loc>http://localhost:1313/tags/camera-calibration/</loc>
     <lastmod>2026-10-21T15:06:12+00:00</lastmod>
   </url><url>
-    <loc>http://localhost:1313/categories/core-concepts/</loc>
-    <lastmod>2026-10-21T15:06:12+00:00</lastmod>
-  </url><url>
     <loc>http://localhost:1313/tags/lens-distortion/</loc>
-    <lastmod>2026-10-21T15:06:12+00:00</lastmod>
-  </url><url>
-    <loc>http://localhost:1313/tags/ros-2/</loc>
     <lastmod>2026-10-21T15:06:12+00:00</lastmod>
   </url><url>
     <loc>http://localhost:1313/rover-camera-calibration-mathematics/</loc>
@@ -69,9 +99,6 @@
     <lastmod>2026-09-20T08:19:05+00:00</lastmod>
   </url><url>
     <loc>http://localhost:1313/tags/arduino-mega/</loc>
-    <lastmod>2026-09-20T08:19:05+00:00</lastmod>
-  </url><url>
-    <loc>http://localhost:1313/tags/lucas-kanade/</loc>
     <lastmod>2026-09-20T08:19:05+00:00</lastmod>
   </url><url>
     <loc>http://localhost:1313/tags/lunar-regolith/</loc>
@@ -93,9 +120,6 @@
     <lastmod>2026-09-20T08:19:05+00:00</lastmod>
   </url><url>
     <loc>http://localhost:1313/tags/space-robotics/</loc>
-    <lastmod>2026-09-20T08:19:05+00:00</lastmod>
-  </url><url>
-    <loc>http://localhost:1313/tags/visual-odometry/</loc>
     <lastmod>2026-09-20T08:19:05+00:00</lastmod>
   </url><url>
     <loc>http://localhost:1313/tags/wheel-encoders/</loc>
@@ -151,9 +175,6 @@
   </url><url>
     <loc>http://localhost:1313/viper-the-new-challenge-of-ai-navigation-in-permanent-moon-shadows/</loc>
     <lastmod>2026-02-28T14:07:44+00:00</lastmod>
-  </url><url>
-    <loc>http://localhost:1313/tags/autonomous-navigation/</loc>
-    <lastmod>2026-02-14T08:30:00+00:00</lastmod>
   </url><url>
     <loc>http://localhost:1313/beyond-reconstruction-zero-shot-anomaly-detection-of-telemetry-with-timercd/</loc>
     <lastmod>2026-02-14T08:30:00+00:00</lastmod>

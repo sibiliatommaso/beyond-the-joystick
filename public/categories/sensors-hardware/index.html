@@ -128,8 +128,6 @@
 
 
 
-
-
 <link rel="stylesheet" href="/css/category-mission-control.css">
 
 <div class="mc-category">
@@ -142,27 +140,84 @@
       <p class="mc-kicker"><span class="mc-live-dot" aria-hidden="true"></span> RESEARCH DIVISION · BEYOND THE JOYSTICK</p>
       <h1 id="mc-category-title">Sensors &amp; Hardware</h1>
       <p class="mc-hero__intro">Explore the concepts, technologies, and missions shaping autonomous robotics.</p>
-
       <div class="mc-hero__meta">
         <span><strong>8</strong> ARTICLES</span>
         <span class="mc-meta-divider" aria-hidden="true"></span>
         <span>FIELD NOTES &amp; TECHNICAL DOSSIERS</span>
       </div>
-
       <a class="mc-scroll-link" href="#category-archive">EXPLORE THE DOSSIERS <span aria-hidden="true">↓</span></a>
     </div>
 
-    <div class="mc-hero__visual" aria-hidden="true">
-      <div class="mc-radar">
-        <span class="mc-radar__ring mc-radar__ring--one"></span>
-        <span class="mc-radar__ring mc-radar__ring--two"></span>
-        <span class="mc-radar__ring mc-radar__ring--three"></span>
-        <span class="mc-radar__cross mc-radar__cross--h"></span>
-        <span class="mc-radar__cross mc-radar__cross--v"></span>
-        <span class="mc-radar__sweep"></span>
-        <span class="mc-radar__point mc-radar__point--one"></span>
-        <span class="mc-radar__point mc-radar__point--two"></span>
-        <span class="mc-radar__point mc-radar__point--three"></span>
+    <div class="mc-hero__visual">
+      <div class="mc-radar" data-article-radar aria-label="Article radar">
+        <span class="mc-radar__ring mc-radar__ring--one" aria-hidden="true"></span>
+        <span class="mc-radar__ring mc-radar__ring--two" aria-hidden="true"></span>
+        <span class="mc-radar__ring mc-radar__ring--three" aria-hidden="true"></span>
+        <span class="mc-radar__cross mc-radar__cross--h" aria-hidden="true"></span>
+        <span class="mc-radar__cross mc-radar__cross--v" aria-hidden="true"></span>
+        <span class="mc-radar__sweep" aria-hidden="true"></span>
+
+        <div class="mc-radar__points" data-radar-points aria-hidden="true">
+          
+            <span
+              class="mc-radar__point"
+              data-radar-point
+              data-title="Camera Geometry Playground: Explore Intrinsics, Pose and Lens Distortion"
+              data-url="/camera-geometry-playground-opencv/"
+            ></span>
+          
+            <span
+              class="mc-radar__point"
+              data-radar-point
+              data-title="Rover Camera Calibration: The Mathematics of Space Vision"
+              data-url="/rover-camera-calibration-mathematics/"
+            ></span>
+          
+            <span
+              class="mc-radar__point"
+              data-radar-point
+              data-title="Rover Slip Estimation on Lunar Sand: Lab Test"
+              data-url="/rover-slip-estimation-on-lunar-sand-lab-test/"
+            ></span>
+          
+            <span
+              class="mc-radar__point"
+              data-radar-point
+              data-title="The New Lunar Gold Rush: How Commercial Rovers are Scaling Autonomous Mobility"
+              data-url="/the-new-lunar-gold-rush-how-commercial-lunar-rovers-are-scaling-autonomous-mobility/"
+            ></span>
+          
+            <span
+              class="mc-radar__point"
+              data-radar-point
+              data-title="What Self-Driving Cars Can (and Can’t) Teach Space Rovers"
+              data-url="/self-driving-cars-and-space-rovers/"
+            ></span>
+          
+            <span
+              class="mc-radar__point"
+              data-radar-point
+              data-title="Automotive vs. Space LiDAR: Why Your Car’s Sensor Can’t Survive Mars"
+              data-url="/automotive-vs-space-lidar/"
+            ></span>
+          
+            <span
+              class="mc-radar__point"
+              data-radar-point
+              data-title="A Deep Dive into Visual Odometry: How Rovers Know ‘How Far’ They’ve Gone"
+              data-url="/how-rovers-know-how-far-theyve-gone/"
+            ></span>
+          
+            <span
+              class="mc-radar__point"
+              data-radar-point
+              data-title="Rover Perception Systems: How LiDAR, Stereo Vision, and IMUs Work Together"
+              data-url="/rover-perception-systems/"
+            ></span>
+          
+        </div>
+
+        <div class="mc-radar__current" data-radar-current aria-live="polite" aria-atomic="true"></div>
       </div>
       <p class="mc-visual-caption">AUTONOMOUS SYSTEMS<br><span>KNOWLEDGE BASE / ONLINE</span></p>
     </div>
@@ -211,7 +266,7 @@
     
   </section>
 
-
+  
   <section class="mc-archive" id="category-archive" aria-labelledby="mc-archive-title">
     <div class="mc-archive__heading">
       <div>
@@ -371,6 +426,15 @@
           
           
           
+            <a href="/categories/algorithms--ai/"><span>Algorithms &amp; AI</span><span aria-hidden="true">↗</span></a>
+          
+        
+      
+        
+        
+          
+          
+          
             <a href="/categories/algorithms-ai/"><span>Algorithms &amp; AI</span><span aria-hidden="true">↗</span></a>
           
         
@@ -399,6 +463,15 @@
           
           
             <a href="/categories/projects-tutorials/"><span>Projects &amp; Tutorials</span><span aria-hidden="true">↗</span></a>
+          
+        
+      
+        
+        
+          
+          
+          
+            <a href="/categories/sensors--hardware/"><span>Sensors &amp; Hardware</span><span aria-hidden="true">↗</span></a>
           
         
       
